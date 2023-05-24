@@ -8,6 +8,10 @@
        }
      }
 
+## 2- Variaveis java
+
+https://github.com/profedney/cadernojava/blob/main/Main.java
+
 
 
 
