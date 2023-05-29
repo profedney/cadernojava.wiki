@@ -16,6 +16,10 @@ https://github.com/profedney/cadernojava/blob/main/Main.java
 
 https://github.com/profedney/cadernojava/blob/main/main.kt
 
+## 4 - Operadores matemáticos Kotlin
+
+https://github.com/profedney/cadernojava/blob/main/opmatematicos.kt
+
 
 
 
