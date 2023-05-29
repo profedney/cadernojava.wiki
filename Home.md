@@ -20,6 +20,10 @@ https://github.com/profedney/cadernojava/blob/main/main.kt
 
 https://github.com/profedney/cadernojava/blob/main/opmatematicos.kt
 
+## 5 - Condição if else kotlin
+
+
+
 
 
 
