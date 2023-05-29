@@ -22,6 +22,8 @@ https://github.com/profedney/cadernojava/blob/main/opmatematicos.kt
 
 ## 5 - Condição if else kotlin
 
+https://github.com/profedney/cadernojava/blob/main/condicao.kt
+
 
 
 
