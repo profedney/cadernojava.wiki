@@ -24,6 +24,11 @@ https://github.com/profedney/cadernojava/blob/main/opmatematicos.kt
 
 https://github.com/profedney/cadernojava/blob/main/condicao.kt
 
+## 6 - Classes em kotlin
+
+
+## 7 - Classes em java
+
 
 
 
