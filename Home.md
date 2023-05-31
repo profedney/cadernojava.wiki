@@ -26,6 +26,8 @@ https://github.com/profedney/cadernojava/blob/main/condicao.kt
 
 ## 6 - Classes em kotlin
 
+https://github.com/profedney/cadernojava/blob/main/classek.kt
+
 
 ## 7 - Classes em java
 
