@@ -29,6 +29,8 @@ https://github.com/profedney/cadernojava/blob/main/condicao.kt
 
 ## 7 - Classes em java
 
+https://github.com/profedney/cadernojava/blob/main/classej.java
+
 
 
 
