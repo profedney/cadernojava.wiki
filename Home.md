@@ -33,6 +33,10 @@ https://github.com/profedney/cadernojava/blob/main/classek.kt
 
 https://github.com/profedney/cadernojava/blob/main/classej.java
 
+## 8 - Metodos Java
+
+https://github.com/profedney/cadernojava/blob/main/Metodosj.java
+
 
 
 
