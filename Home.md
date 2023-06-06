@@ -37,6 +37,10 @@ https://github.com/profedney/cadernojava/blob/main/classej.java
 
 https://github.com/profedney/cadernojava/blob/main/Metodosj.java
 
+## 9 - Variaveis booleana kotlin
+
+https://github.com/profedney/cadernojava/blob/main/variaveisbooleana.kt
+
 
 
 
