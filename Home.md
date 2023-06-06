@@ -41,6 +41,10 @@ https://github.com/profedney/cadernojava/blob/main/Metodosj.java
 
 https://github.com/profedney/cadernojava/blob/main/variaveisbooleana.kt
 
+## 10 - Funções Kotlin
+
+https://github.com/profedney/cadernojava/blob/main/funcoeskotlin.kt
+
 
 
 
