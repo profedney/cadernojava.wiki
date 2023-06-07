@@ -45,6 +45,10 @@ https://github.com/profedney/cadernojava/blob/main/variaveisbooleana.kt
 
 https://github.com/profedney/cadernojava/blob/main/funcoeskotlin.kt
 
+## 11 - Funções kotlin (passando parâmetros e retornando
+
+https://github.com/profedney/cadernojava/blob/main/funcoes3k.kt
+
 
 
 
