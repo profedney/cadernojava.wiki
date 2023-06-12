@@ -49,6 +49,10 @@ https://github.com/profedney/cadernojava/blob/main/funcoeskotlin.kt
 
 https://github.com/profedney/cadernojava/blob/main/funcoes3k.kt
 
+## 12 - Classe e metodo kotlin
+
+https://github.com/profedney/cadernojava/blob/main/classemetodokotlin.kt
+
 
 
 
