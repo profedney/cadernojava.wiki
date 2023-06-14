@@ -55,7 +55,7 @@ https://github.com/profedney/cadernojava/blob/main/classemetodokotlin.kt
 
 ## 13 - Tutorial Calculadora Kotlin
 
-### Passo 1 - acesso app `replit.com`
+* Acesso app `replit.com`
 
 Para programar uma calculadora 4 operações usando a linguagem Kotlin, faremos uso do app replit.com
 Faça login no replit.com e em busque pela linguagem kotlin
