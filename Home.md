@@ -94,6 +94,8 @@ coloque o código abaixo e dê play para ver o funcionamento:
 * a calculadora também solicita do usuário para digitar no teclado, mas todo dado digitado pelo usuário é entendido pelo interpretador kotlin como um dado `String`, ou seja como texto.
 * É necessário então transformar o dado `String` para `Int` (inteiro) usando a função `.toInt()` como no exemplo `num1.toInt()`
 
+código no repositório: https://github.com/profedney/cadernojava/blob/main/calculadorak.kt
+
 
 
 
