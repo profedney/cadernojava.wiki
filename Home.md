@@ -91,7 +91,7 @@ coloque o código abaixo e dê play para ver o funcionamento:
 
 * A função `println()` exibe uma mensagem na tela
 * Em seguida a função `readLine()!!` solicita digitação do usuário e grava em uma variável
-* a calculadora também solicita do usuário para digitar no teclado, mas todo dado digitado pelo usuário é intendido pelo interpretador kotlin como um dado `String`, ou seja como texto.
+* a calculadora também solicita do usuário para digitar no teclado, mas todo dado digitado pelo usuário é entendido pelo interpretador kotlin como um dado `String`, ou seja como texto.
 * É necessário então transformar o dado `String` para `Int` (inteiro) usando a função `.toInt()` como no exemplo `num1.toInt()`
 
 
