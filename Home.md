@@ -55,7 +55,40 @@ https://github.com/profedney/cadernojava/blob/main/classemetodokotlin.kt
 
 ## 13 - Tutorial Calculadora Kotlin
 
-Passo 1 - acesso app `replit.com`
+### Passo 1 - acesso app `replit.com`
+
+Para programar uma calculadora 4 operações usando a linguagem Kotlin, faremos uso do app replit.com
+Faça login no replit.com e em busque pela linguagem kotlin
+crie um novo programa kotlin
+
+coloque o código abaixo e dê play para ver o funcionamento:
+
+     fun main(args: Array<String>) {
+        // 1 - Faça um programa em kotlin que solicite dois numeros inteiros do usuario, o programa faz a soma desses números e exibe a resposta
+  
+       println("Qual seu nome?")
+       var texto=readLine()!!
+       println("Seja bem vindo " +texto)
+
+       println("Digite um numero inteiro: ")
+       var num1=readLine()!!
+       var numero1=num1.toInt()
+       println("Ok, digite outro numero: ")
+       var num2=readLine()!!
+       var numero2=num2.toInt()
+       var soma=numero1+numero2
+       println("A soma é: "+soma)
+       //agora inclua as funcionalidades de subtração multiplicação e divisão
+       var sub=numero1-numero2
+       var multi=numero1*numero2
+       var div=numero1/numero2
+       println("A subtração é: "+ sub)
+       println("A multiplicação é: "+ multi)
+       println("A Divisão é: "+ div)
+  
+    }
+
+
 
 
 
