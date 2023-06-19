@@ -137,6 +137,7 @@ O programa faz o cálculo e responde com as raízes da equação, x1 e x2
   
      }
 
+link github: https://github.com/profedney/cadernojava/blob/main/equacaok.kt
 
 
 
