@@ -96,6 +96,18 @@ coloque o código abaixo e dê play para ver o funcionamento:
 
 código no repositório: https://github.com/profedney/cadernojava/blob/main/calculadorak.kt
 
+## 14 - ATV 16 - raízes equação
+
+Vamos fazer um programa em kotlin que solicite tres numeros reais(Double) do usuário, sendo os coeficientes da equação do segundo grau, a, b e c -> ax²+bx+c=0
+O programa faz o cálculo e responde com as raízes da equação, x1 e x2
+
+
+
+
+
+
+
+
 
 
 
