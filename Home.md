@@ -1,6 +1,6 @@
 # Caderno Java e Kotlin
 
-## 1- java - Olá Mundo
+## 1- Java - Olá Mundo
 Para programar e compilar um programa em Java no Windows 10 usando a IDE DrJava, você precisa seguir algumas etapas. Certifique-se de verificar se você possui as ferramentas Java Runtime Environment (JRE) e Java Development Kit (JDK) instaladas em seu sistema antes de começar.
 
 Verificando se o JRE e o JDK estão instalados:
