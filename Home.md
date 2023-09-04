@@ -58,7 +58,7 @@ Digite o seguinte código Java no novo arquivo:
        }
      }
 
-Salve o arquivo com o nome "OlaMundo.java" em um local de sua escolha.
+Salve o arquivo com o nome "Ola.java" em um local de sua escolha.
 
 Clique em "Compile" (Compilar) no DrJava para compilar o programa. Certifique-se de que não haja erros de compilação.
 
