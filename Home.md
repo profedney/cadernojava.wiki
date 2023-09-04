@@ -1,12 +1,68 @@
 # Caderno Java
 
 ## 1- java - Olá Mundo
+Para programar e compilar um programa em Java no Windows 10 usando a IDE DrJava, você precisa seguir algumas etapas. Certifique-se de verificar se você possui as ferramentas Java Runtime Environment (JRE) e Java Development Kit (JDK) instaladas em seu sistema antes de começar.
+
+Verificando se o JRE e o JDK estão instalados:
+
+Abra o "Prompt de Comando" (CMD) ou o "Windows PowerShell" e digite os seguintes comandos para verificar a instalação do JRE e do JDK:
+
+Verifique a versão do JRE:
+
+`java -version`
+
+Isso deve exibir informações sobre a versão do JRE, caso esteja instalado.
+
+Verifique a versão do JDK:
+
+`javac -version`
+
+Isso deve exibir informações sobre a versão do JDK, caso esteja instalado.
+
+Se nenhum dos comandos retornar uma versão, você precisará instalar o JDK.
+
+Instalando o JDK (caso não esteja instalado):
+
+Baixe o JDK mais recente da Oracle ou de outra fonte confiável. Certifique-se de escolher a versão adequada ao seu sistema operacional (Windows 64 bits ou 32 bits).
+
+Execute o instalador do JDK e siga as instruções na tela para concluir a instalação.
+
+Configurando as variáveis de ambiente:
+
+Após a instalação do JDK, você precisará configurar as variáveis de ambiente para que o sistema saiba onde encontrar o JDK. Para fazer isso:
+
+a. Pressione a tecla Windows, digite "Variáveis de ambiente" e selecione "Editar variáveis de ambiente do sistema".
+
+b. Na janela "Propriedades do sistema", clique no botão "Variáveis de ambiente".
+
+c. Na seção "Variáveis de sistema", encontre a variável "Path" e clique em "Editar".
+
+d. Adicione o caminho para a pasta "bin" do JDK ao final da lista. Por exemplo, se o JDK estiver instalado em "C:\Program Files\Java\jdk1.8.0_301\bin", adicione este caminho ao final da lista.
+
+Clique em "OK" para fechar todas as janelas de configuração de variáveis de ambiente.
+
+Programando e compilando um programa "Olá Mundo" com DrJava:
+
+Baixe e instale a IDE DrJava a partir do site oficial: http://www.drjava.org/
+
+Abra o DrJava.
+
+No DrJava, clique em "File" (Arquivo) e escolha "New" (Novo) para criar um novo arquivo de código.
+
+Digite o seguinte código Java no novo arquivo:
+
 
      public class Ola {
        public static void main(String[] args) {
          System.out.println("Olá Mundo");
        }
      }
+
+Salve o arquivo com o nome "OlaMundo.java" em um local de sua escolha.
+
+Clique em "Compile" (Compilar) no DrJava para compilar o programa. Certifique-se de que não haja erros de compilação.
+
+Após a compilação bem-sucedida, clique em "Run" (Executar) para executar o programa. Você verá a saída "Olá, Mundo!" no console.
 
 ## 2- Variaveis java
 
