@@ -101,16 +101,30 @@ Em resumo, o programa solicita um número de 1 a 7, determina o dia da semana co
 
 * código fonte: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt
 
-Digite o seguinte código Java no novo arquivo:
+Digite o seguinte código kotlin no novo arquivo:
 
 
-     public class Ola {
-       public static void main(String[] args) {
-         System.out.println("Olá Mundo");
-       }
+     fun main (){
+        println("digite um numero entre 1 e 7");
+        var num1=readLine()!!
+        var dia=num1.toInt()
+        val result = when (dia) {
+        1 -> "Domingo"
+        2 -> "Segunda"
+        3 -> "Terça"
+        4 -> "Quarta"
+        5 -> "Quinta"
+        6 -> "Sexta"
+        7 -> "Sábado"
+        else -> "Dia Inválido."
+        }
+        //uma maneira é concatenar usando o sinal de +
+        println("O numero: "+dia+", corresponde a: "+result)  
+        //a outra maneira é usar osinal de $ para as variaveis
+        println("O numero: $dia, corresponde a: $result")  
      }
 
-Salve o arquivo com o nome "Ola.java" em um local de sua escolha.
+Salve o arquivo com o nome "main.kt" em um local de sua escolha.
 
 
 ## 6 - Classes em kotlin
