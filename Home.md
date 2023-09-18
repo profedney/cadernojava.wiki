@@ -101,6 +101,7 @@ Em resumo, o programa solicita um número de 1 a 7, determina o dia da semana co
 
 * código fonte: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt
 
+
     fun main (){
       println("digite um numero entre 1 e 7");
       var num1=readLine()!!
@@ -116,8 +117,7 @@ Em resumo, o programa solicita um número de 1 a 7, determina o dia da semana co
         else -> "Dia Inválido."
       }
       //uma maneira é concatenar usando o sinal de +
-      println("O numero: "+dia+", corresponde a: "+result)
-  
+      println("O numero: "+dia+", corresponde a: "+result)  
       //a outra maneira é usar osinal de $ para as variaveis
       println("O numero: $dia, corresponde a: $result")
     }
