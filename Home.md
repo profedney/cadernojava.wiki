@@ -101,6 +101,7 @@ Em resumo, o programa solicita um número de 1 a 7, determina o dia da semana co
 
 * código fonte: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt
 
+veja o código a seguir:
 
     fun main (){
       println("digite um numero entre 1 e 7");
