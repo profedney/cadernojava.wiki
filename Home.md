@@ -80,6 +80,49 @@ https://github.com/profedney/cadernojava/blob/main/opmatematicos.kt
 
 https://github.com/profedney/cadernojava/blob/main/condicao.kt
 
+* Atividade: Crie um programa kotlin que peça para o usuário digitar um número entre 1 e 7 , dependendo da resposta do usuário o programa responde com o nome do dia da semana correspondente, por exemplo 1 -> “Domingo”. Rode e teste o funcionamento do programa.
+*Resposta: Este programa em Kotlin é um simples aplicativo de linha de comando que solicita ao usuário que digite um número entre 1 e 7, e em seguida, determina e exibe o dia da semana correspondente com base no número inserido. Aqui está o que acontece passo a passo:
+
+O programa exibe a mensagem "digite um numero entre 1 e 7" no console.
+
+O programa lê a entrada do usuário usando a função readLine() e armazena o valor em num1. O !! após readLine() indica que estamos supondo que o valor não será nulo, ou seja, estamos assumindo que o usuário fornecerá uma entrada válida.
+
+O programa converte a entrada do usuário, que é uma string, em um número inteiro usando toInt() e armazena o resultado na variável dia.
+
+Em seguida, o programa utiliza uma expressão when para determinar o dia da semana correspondente ao número inserido (dia). Cada caso (case) corresponde a um número de 1 a 7, e o programa associa o número a um nome de dia da semana. Se o número não estiver dentro desse intervalo, ele exibirá "Dia Inválido."
+
+O programa utiliza duas maneiras diferentes de formatar a saída:
+
+A primeira maneira concatena strings usando o operador + para combinar o texto e as variáveis, criando uma mensagem que mostra o número e o nome do dia da semana correspondente.
+A segunda maneira usa a interpolação de strings no Kotlin, que permite que as variáveis sejam incorporadas diretamente no texto entre $ e {}.
+Finalmente, o programa imprime a mensagem formatada na saída padrão duas vezes, uma vez para cada método de formatação.
+
+Em resumo, o programa solicita um número de 1 a 7, determina o dia da semana correspondente e exibe uma mensagem formatada que mostra o número e o nome do dia da semana.
+
+* código fonte: https://github.com/profedney/cadernojava/blob/main/qualdiadasemana.kt
+
+    fun main (){
+      println("digite um numero entre 1 e 7");
+      var num1=readLine()!!
+      var dia=num1.toInt()
+      val result = when (dia) {
+        1 -> "Domingo"
+        2 -> "Segunda"
+        3 -> "Terça"
+        4 -> "Quarta"
+        5 -> "Quinta"
+        6 -> "Sexta"
+        7 -> "Sábado"
+        else -> "Dia Inválido."
+      }
+      //uma maneira é concatenar usando o sinal de +
+      println("O numero: "+dia+", corresponde a: "+result)
+  
+      //a outra maneira é usar osinal de $ para as variaveis
+      println("O numero: $dia, corresponde a: $result")
+    }
+
+
 ## 6 - Classes em kotlin
 
 https://github.com/profedney/cadernojava/blob/main/classek.kt
