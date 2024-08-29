@@ -1,5 +1,70 @@
 # Caderno Java e Kotlin
 
+Aqui está um tutorial simples para criar um "Olá, Mundo" em Java, utilizando a documentação do W3Schools e o Replit para rodar o código. Esse conteúdo é ideal para ser inserido em uma wiki do GitHub.
+
+---
+
+## **Criando seu primeiro programa em Java - Olá, Mundo!**
+
+### **Introdução**
+Neste tutorial, você aprenderá como criar e executar um simples programa "Olá, Mundo!" em Java. Utilizaremos o [W3Schools](https://www.w3schools.com/java/java_intro.asp) para a documentação de referência e o [Replit](https://replit.com/~) para executar o código.
+
+### **Passo 1: Configurando o ambiente no Replit**
+
+1. **Acesse o Replit:**
+   - Visite o site [Replit](https://replit.com/) e crie uma conta, caso ainda não tenha.
+   - Após o login, clique em **"Create"** para criar um novo projeto.
+
+2. **Escolha Java como a linguagem:**
+   - Na lista de linguagens, selecione **Java**.
+
+3. **Nomeie seu projeto:**
+   - Dê um nome ao seu projeto, como "OlaMundoJava".
+
+4. **Crie o projeto:**
+   - Clique em **"Create Repl"** para criar o projeto.
+
+### **Passo 2: Escrevendo o código**
+
+1. **Entendendo a estrutura básica:**
+   - No arquivo `Main.java`, você verá uma estrutura básica de um programa Java.
+   - O W3Schools explica a estrutura de um programa Java [aqui](https://www.w3schools.com/java/java_syntax.asp).
+
+2. **Escreva o código "Olá, Mundo":**
+   - Substitua o conteúdo de `Main.java` pelo seguinte código:
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        System.out.println("Olá, Mundo!");
+    }
+}
+```
+
+3. **Explicação do código:**
+   - `public class Main`: Define uma classe chamada `Main`. Em Java, todo código deve estar dentro de uma classe.
+   - `public static void main(String[] args)`: Este é o método principal que o Java executa ao rodar o programa.
+   - `System.out.println("Olá, Mundo!");`: Imprime o texto "Olá, Mundo!" na tela.
+
+### **Passo 3: Executando o código**
+
+1. **Execute o programa:**
+   - No Replit, clique no botão **"Run"** para executar o código.
+   - O resultado "Olá, Mundo!" aparecerá na console à direita.
+
+### **Passo 4: Consultando a documentação do W3Schools**
+
+1. **Aprenda mais sobre Java:**
+   - Para entender mais sobre os conceitos básicos de Java, como variáveis, loops, e métodos, consulte a documentação do W3Schools [aqui](https://www.w3schools.com/java/).
+
+### **Conclusão**
+Parabéns! Você criou e executou seu primeiro programa em Java. Este é o ponto de partida para aprender mais sobre a linguagem e começar a desenvolver programas mais complexos.
+
+--- 
+
+Esse tutorial deve fornecer uma introdução clara e direta para quem deseja começar a programar em Java usando ferramentas e recursos acessíveis.
+
+
 ## 1- Java - Olá Mundo
 Para programar e compilar um programa em Java no Windows 10 usando a IDE DrJava, você precisa seguir algumas etapas. Certifique-se de verificar se você possui as ferramentas Java Runtime Environment (JRE) e Java Development Kit (JDK) instaladas em seu sistema antes de começar.
 
