@@ -1,8 +1,6 @@
 # Caderno Java e Kotlin
 
-Aqui está um tutorial simples para criar um "Olá, Mundo" em Java, utilizando a documentação do W3Schools e o Replit para rodar o código. Esse conteúdo é ideal para ser inserido em uma wiki do GitHub.
 
----
 
 ## **Criando seu primeiro programa em Java - Olá, Mundo!**
 
@@ -60,9 +58,6 @@ public class Main {
 ### **Conclusão**
 Parabéns! Você criou e executou seu primeiro programa em Java. Este é o ponto de partida para aprender mais sobre a linguagem e começar a desenvolver programas mais complexos.
 
---- 
-
-Esse tutorial deve fornecer uma introdução clara e direta para quem deseja começar a programar em Java usando ferramentas e recursos acessíveis.
 
 
 ## 1- Java - Olá Mundo
