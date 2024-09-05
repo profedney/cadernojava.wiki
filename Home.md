@@ -60,7 +60,7 @@ Parabéns! Você criou e executou seu primeiro programa em Java. Este é o ponto
 
 
 
-## 1- Java - Olá Mundo
+# 1- Java - Olá Mundo
 Para programar e compilar um programa em Java no Windows 10 usando a IDE DrJava, você precisa seguir algumas etapas. Certifique-se de verificar se você possui as ferramentas Java Runtime Environment (JRE) e Java Development Kit (JDK) instaladas em seu sistema antes de começar.
 
 Verificando se o JRE e o JDK estão instalados:
@@ -124,19 +124,101 @@ Clique em "Compile" (Compilar) no DrJava para compilar o programa. Certifique-se
 
 Após a compilação bem-sucedida, clique em "Run" (Executar) para executar o programa. Você verá a saída "Olá, Mundo!" no console.
 
-## 2- Variaveis java
+# 2- Variaveis java
 
 https://github.com/profedney/cadernojava/blob/main/Main.java
 
-## 3 - Ola Mundo Kotlin e variaveis
+
+
+# 3 - Kotlin: Olá Mundo e Uso de Variáveis
 
 https://github.com/profedney/cadernojava/blob/main/main.kt
 
-## 4 - Operadores matemáticos Kotlin
+Neste tutorial, vamos aprender a escrever um programa simples em Kotlin que exibe "Olá Mundo" e como declarar e utilizar variáveis. Vamos usar a [documentação do W3Schools](https://www.w3schools.com/kotlin/) como referência e o [Replit](https://replit.com/) para rodar nosso código.
+
+## Requisitos
+
+- Conta no [Replit](https://replit.com/)
+- Acesso à internet
+- Conhecimentos básicos de programação (desejável)
+
+## Passo 1: Criando o Projeto no Replit
+
+1. Acesse [Replit](https://replit.com/).
+2. Faça login ou crie uma conta.
+3. Na página inicial, clique em **Create**.
+4. Escolha **Kotlin** como linguagem de programação.
+5. Dê um nome ao seu projeto, como `OlaMundoKotlin`.
+6. Clique em **Create Repl**.
+
+## Passo 2: Escrevendo o Programa
+
+No arquivo `Main.kt`, substitua o conteúdo com o seguinte código:
+
+```kotlin
+fun main() {
+  println("Olá Mundo")   // Exibe a mensagem Olá Mundo
+
+  // Declaração de variáveis
+  var nome: String = "Edney"
+  val nascimento: Int = 1975
+
+  // Exibe o nome e o ano de nascimento
+  println(nome)
+  println(nascimento)
+
+  // Outros exemplos de tipos de variáveis
+  val myNum: Int = 5                // Número inteiro
+  val myDoubleNum: Double = 5.99     // Número com ponto flutuante (Double)
+  val myLetter: Char = 'D'           // Caractere (Char)
+  val myBoolean: Boolean = true      // Booleano (Verdadeiro ou Falso)
+  val myText: String = "Olá"         // Cadeia de caracteres (String)
+
+  // Exibe os valores das variáveis
+  println(myNum)
+  println(myDoubleNum)
+  println(myLetter)
+  println(myBoolean)
+  println(myText)
+}
+```
+
+### Explicação do Código
+
+- **fun main()**: A função principal, onde o código é executado.
+- **println()**: Função que imprime um texto no console.
+- **var**: Declara uma variável que pode ser modificada.
+- **val**: Declara uma variável que é constante (não pode ser modificada).
+- **Tipos de dados**: Int, Double, Char, Boolean, String são exemplos de tipos de dados usados para armazenar diferentes tipos de valores.
+
+## Passo 3: Executando o Programa
+
+Após colar o código no Replit:
+
+1. Clique no botão **Run**.
+2. O console exibirá a saída:
+
+```
+Olá Mundo
+Edney
+1975
+5
+5.99
+D
+true
+Olá
+```
+
+## Conclusão
+
+Neste tutorial, você aprendeu como escrever um programa básico em Kotlin, imprimir textos no console e declarar variáveis com diferentes tipos de dados. Para mais informações sobre Kotlin, você pode consultar a [documentação oficial](https://kotlinlang.org/docs/home.html) e continuar praticando no Replit.
+
+
+# 4 - Operadores matemáticos Kotlin
 
 https://github.com/profedney/cadernojava/blob/main/opmatematicos.kt
 
-## 5 - Condição if else kotlin
+# 5 - Condição if else kotlin
 
 https://github.com/profedney/cadernojava/blob/main/condicao.kt
 
